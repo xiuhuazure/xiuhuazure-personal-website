@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Nunito:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&text=Xiuhuazure&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=20">
+  <link rel="stylesheet" href="/styles.css?v=22">
 </head>
 <body>
 
@@ -216,10 +216,11 @@
         </div>
 
         <!--
-          ===== HOW TO ADD A VIDEO (full guide: docs/EDITING.md) =====
-          Copy this block, paste it as the FIRST card inside <div class="shelf">,
-          and add class "entry--feature" to whichever card should be the big one.
+          ===== HOW TO ADD A CARD (full guide: docs/EDITING.md) =====
+          Layout: the card with "entry--feature" is the wide one on top (only one card should have it);
+          every other card sits in an equal row below. Paste new cards right after <div class="shelf">.
 
+          VIDEO card (VIDEO_ID = the part after "watch?v=" in the YouTube link, used twice):
           <a class="entry" href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener">
             <div class="thumb thumb--photo">
               <img class="thumb__img" src="https://i.ytimg.com/vi/VIDEO_ID/hqdefault.jpg" alt="" loading="lazy">
@@ -227,13 +228,23 @@
             </div>
             <div class="entry__meta">
               <span class="entry__cat">gameplay / genshin impact</span>
-              <span class="entry__line">One sentence about the video.</span>
+              <span class="entry__line">One or two sentences about the video.</span>
             </div>
           </a>
 
-          VIDEO_ID = the part after "watch?v=" in the YouTube link (twice above).
-          Your own picture instead: put it in assets/videos/ and use
-          src="/assets/videos/your-file.jpg"
+          SUBSTACK ARTICLE card (no play button; COVER_IMAGE_URL = right-click the article's cover image, Copy image address):
+          <a class="entry" href="ARTICLE_LINK" target="_blank" rel="noopener">
+            <div class="thumb thumb--photo">
+              <img class="thumb__img" src="COVER_IMAGE_URL" alt="" loading="lazy">
+            </div>
+            <div class="entry__meta">
+              <span class="entry__cat">writing / substack</span>
+              <span class="entry__line">The article title or one line about it.</span>
+            </div>
+          </a>
+
+          For the wide top card, also add a title line inside entry__meta:
+          <span class="entry__title">Title of the video or article</span>
         -->
         <div class="shelf">
           <a class="entry entry--feature" href="https://www.youtube.com/watch?v=LR5IGXB5kIU" target="_blank" rel="noopener">
@@ -243,7 +254,8 @@
             </div>
             <div class="entry__meta">
               <span class="entry__cat">side quest no. 01 / genshin impact</span>
-              <span class="entry__line">Exploring Mondstadt to 100% (pt. 1): Windrest Peak, the Brightcrown Mountains, and a little primogem farming along the way.</span>
+              <span class="entry__title">Exploring Mondstadt to 100% (pt. 1)</span>
+              <span class="entry__line">Windrest Peak, the Brightcrown Mountains, and a little primogem farming along the way.</span>
             </div>
           </a>
 

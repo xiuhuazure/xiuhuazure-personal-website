@@ -40,15 +40,24 @@ Then change three things:
 
 The thumbnail comes straight from YouTube, so you don't need to upload anything.
 
-## 4. Choose the big card
+## 4. The featured card
 
-The card with `class="entry entry--feature"` is the large one on the left.
+The card with `class="entry entry--feature"` is the wide one on top. Every other card sits in an equal row below
+(two per row, or three per row once you have three or more).
 Move `entry--feature` to the card you want featured, and make sure only one card has it.
+The featured card can also show a title: add `<span class="entry__title">Your title</span>` inside its `entry__meta`.
+
+## 4b. Adding a Substack article
+
+Use the "SUBSTACK ARTICLE card" template in the note above the cards in `index.html`.
+Replace `ARTICLE_LINK` with the post's link and `COVER_IMAGE_URL` with its cover image
+(on the post, right-click the cover image and choose Copy image address).
+Covers are cropped to the same 16:9 frame as videos, so keep the important part near the centre.
 
 ## 5. Remove the sample cards
 
 Each old placeholder card starts with `<a class="entry` and ends with `</a>`, and has `sample entry` in it.
-Delete everything from its `<a` to its `</a>`. Keep three cards in total, so the layout stays balanced.
+Delete everything from its `<a` to its `</a>`. Keep one featured card plus an even number below (2, or 3 once you have more), so the rows look full.
 
 ## 6. Save
 
