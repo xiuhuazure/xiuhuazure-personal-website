@@ -29,4 +29,11 @@
     a.textContent = addr;
     el.replaceWith(a);
   });
+  // phones: fade the label stamp on photo cards once the card is mostly on screen
+  if (window.matchMedia && matchMedia('(hover: none)').matches && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { en.target.classList.toggle('in-view', en.intersectionRatio >= 0.6); });
+    }, { threshold: [0, 0.6, 1] });
+    document.querySelectorAll('.entry').forEach(function (el) { if (el.querySelector('.thumb--photo .thumb__plate')) io.observe(el); });
+  }
 })();
