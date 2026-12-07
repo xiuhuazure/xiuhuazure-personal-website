@@ -527,6 +527,7 @@ a.entry:hover { transform: translateY(-3px); background: #2F3B57; }
 /* real thumbnails: the image fills the card, decorations hidden */
 .thumb--photo { background: var(--surface-dark); }
 .thumb__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.thumb--photo .thumb__plate { z-index: 1; }
 .thumb--photo .thumb__play { opacity: .9; z-index: 1; border-left-color: var(--surface-light); filter: drop-shadow(0 1px 3px rgba(0,0,0,.5)); }
 .thumb__moon {
   position: absolute;
